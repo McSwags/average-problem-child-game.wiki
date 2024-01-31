@@ -1,3 +1,5 @@
 Welcome to the average-problem-child-game wiki!
 
 This is a very buggy game starring Jard, a sentient cannibalistic slimeball. He creates slime children, and then consumes them to use as ammunition. He cares not about anyone but himself and his money. He wears a red hoodie, baggy jeans and a massive chain. Not to mention the black cap he always wears. Jard used to have a wife and children, but in the pursuit of cash money, he consumed them and went on a personal journey to discover his true self. Selfish, money hungry, would be a tyrant if he could. The only limiter to his power and reign is the fact that no one takes him seriously, and he is the only member of his race (he created his wife and kids out of himself). Other's view him as a crazed freak that lives only in his own fantasy. What a charming guy.
+
+Written by
