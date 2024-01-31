@@ -1,4 +1,4 @@
-In the fictional realm of Terranor, amidst the ancient ruins and mystical landscapes, lived a peculiar creature known as Jard. Born from a unique combination of magic and natural elements, Jard was a sentient slimeball unlike any other. His form constantly shifting and pulsating, he had an insatiable appetite for not only sustenance but power as well.
+In the fictional realm of REDACTED, amidst the ancient ruins and mystical landscapes, lived a peculiar creature known as Jard. Born from a unique combination of magic and natural elements, Jard was a sentient slimeball unlike any other. His form constantly shifting and pulsating, he had an insatiable appetite for not only sustenance but power as well.
 
 Jard possessed a disturbing ability to create slime children, molding them from his viscous body. However, his twisted nature and selfish desires led him to consume these hapless creations, turning them into unique slime projectiles he could utilize as ammunition in his quest for domination.
 
@@ -6,8 +6,8 @@ Obsessed with wealth and personal gain, Jard cared little for the plights or liv
 
 Once, Jard had a wife and children, a small family he had created from himself. However, driven by his greed, he devoured them, believing that their essence would somehow increase his power and financial success. This twisted act left him empty inside, and he embarked on a perilous journey to discover the truth about his existence and perhaps find redemption.
 
-Jard's single-minded pursuit of personal gain fueled a desire to establish himself as a tyrant, ruling over all those who dared to cross his path. However, his ambitions were constantly hampered by the fact that he was the solitary member of his peculiar race. The inhabitants of Terranor, viewing him as a deranged and delusional creature living solely within his own macabre fantasy, found it difficult to take him seriously.
+Jard's single-minded pursuit of personal gain fueled a desire to establish himself as a tyrant, ruling over all those who dared to cross his path. However, his ambitions were constantly hampered by the fact that he was the solitary member of his peculiar race. The inhabitants of REDACTED, viewing him as a deranged and delusional creature living solely within his own macabre fantasy, found it difficult to take him seriously.
 
 Despite his terrifying abilities and potential for destruction, Jard remained a crazed freak in the eyes of others, an outcast destined to roam the land alone. Undeterred, he continued to scheme and plot, forever seeking ways to manipulate and exploit those around him to further his desires.
 
-In the troubled and mystical realm of Terranor, Jard stood as a grim reminder of the darkness that lurked beneath the surface. A slimeball with a heart consumed by greed, he reveled in his wickedness, forever yearning for the day when his true potential would be recognized and his rule would commence.
+In the troubled and mystical realm of REDACTED, Jard stood as a grim reminder of the darkness that lurked beneath the surface. A slimeball with a heart consumed by greed, he reveled in his wickedness, forever yearning for the day when his true potential would be recognized and his rule would commence.
