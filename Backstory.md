@@ -2,7 +2,7 @@ In the fictional realm of REDACTED, amidst the ancient ruins and mystical landsc
 
 Jard possessed a disturbing ability to create slime children, molding them from his viscous body. However, his twisted nature and selfish desires led him to consume these hapless creations, turning them into unique slime projectiles he could utilize as ammunition in his quest for domination.
 
-Obsessed with wealth and personal gain, Jard cared little for the plights or lives of others. Money was his religion, and he would stop at nothing to amass vast fortunes and bask in the opulence they brought. Clad in a crimson hoodie, baggy jeans, and a massive chain that clinked with every movement, he reveled in exhibiting his perceived wealth to the world. Atop his squishy form, he wore a perpetually tilted black cap, adding to his enigmatic appearance.
+Obsessed with wealth and personal gain, Jard cared little for the plights or lives of others. Money was his religion, and he would stop at nothing to amass vast fortunes and bask in the opulence they brought. Clad in a crimson hoodie, baggy jeans, and a massive gold chain that clinked with every movement, he reveled in exhibiting his perceived wealth to the world. Atop his squishy form, he wore a perpetually tilted black cap, adding to his enigmatic appearance.
 
 Once, Jard had a wife and children, a small family he had created from himself. However, driven by his greed, he devoured them, believing that their essence would somehow increase his power and financial success. This twisted act left him empty inside, and he embarked on a perilous journey to discover the truth about his existence and perhaps find redemption.
 
